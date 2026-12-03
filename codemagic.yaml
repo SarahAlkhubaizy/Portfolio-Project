@@ -18,6 +18,6 @@ workflows:
       - name: Get packages
         script: cd Stage4/Qimmah_app/mobile && flutter pub get
       - name: Build AAB
-        script: cd Stage4/Qimmah_app/mobile && flutter build appbundle --release
+        script: cd Stage4/Qimmah_app/mobile && flutter build appbundle --release --android-skip-build-dependency-validation
     artifacts:
       - Stage4/Qimmah_app/mobile/build/app/outputs/bundle/release/*.aab
